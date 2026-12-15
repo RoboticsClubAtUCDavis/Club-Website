@@ -52,10 +52,8 @@ const base = import.meta.env.BASE_URL;
   </div>
 
   <div class="container footer-bottom">
-    <div class="footer-contact">
-    </div>
-    <p>(c) {new Date().getFullYear()} Davis Robotics Club. All rights reserved.</p>
-    <p>Built with <a href="https://astro.build" target="_blank" rel="noopener">Astro</a></p>
+    <p class="footer-copyright">&copy; {new Date().getFullYear()} Davis Robotics Club at UC Davis. All rights reserved.</p>
+    <p class="footer-credit">Built with <a href="https://astro.build" target="_blank" rel="noopener">Astro</a></p>
   </div>
 </footer>
 
@@ -237,11 +235,18 @@ const base = import.meta.env.BASE_URL;
   color: #A3A6B0;
 }
 
-.footer-contact {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  min-width: min(100%, 300px);
+.footer-copyright,
+.footer-credit {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.footer-copyright {
+  text-align: left;
+}
+
+.footer-credit {
+  text-align: right;
 }
 
 .footer-bottom a {
