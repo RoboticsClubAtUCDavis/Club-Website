@@ -70,6 +70,29 @@ const base = import.meta.env.BASE_URL;
     </div>
   </section>
 
+  <!-- Social feed -->
+  <section class="section about-feed-section">
+    <div class="container">
+      <p class="section-label">From the club</p>
+      <h2 class="section-title">Follow our latest builds</h2>
+      <div class="about-feed">
+        <behold-widget feed-id="j5xjpqgi659FuEYAxQTJ"></behold-widget>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (() => {
+      if (window.__bhldScript) return;
+      window.__bhldScript = true;
+      const d = document;
+      const s = d.createElement('script');
+      s.type = 'module';
+      s.src = 'https://w.behold.so/widget.js';
+      setTimeout(() => d.head.append(s), 0);
+    })();
+  </script>
+
 </Layout>
 
 <style>
@@ -129,6 +152,15 @@ const base = import.meta.env.BASE_URL;
 }
 
 .value-body { font-size: 0.875rem; color: var(--text-muted); line-height: 1.7; }
+
+.about-feed-section {
+  border-bottom: none;
+}
+
+.about-feed {
+  width: 100%;
+  margin-top: 2rem;
+}
 
 @media (max-width: 700px) {
   .about-grid { grid-template-columns: 1fr; }
